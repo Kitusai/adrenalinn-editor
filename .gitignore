@@ -1,0 +1,13 @@
+.build/
+.swiftpm/
+*.app
+*.zip
+build-log.txt
+RELEASE-NOTES.md
+Journaux/
+Sauvegardes/
+Screens/
+Documentation/
+Tests_Reaper*/
+.DS_Store
+*.xcodeproj

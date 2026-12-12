@@ -1,0 +1,1332 @@
+[
+ {
+  "n": 0,
+  "name": "Basic Boom Chik Boom Chik beat",
+  "tempo": 110,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 1,
+  "name": "Basic Boom Chik Ba-Boom Chik beat",
+  "tempo": 110,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 2,
+  "name": "Start Me Up",
+  "tempo": 121,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 3,
+  "name": "Basic Boom Chik BoomBoom Chik beat",
+  "tempo": 110,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 4,
+  "name": "Half time beat",
+  "tempo": 110,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 5,
+  "name": "Half time beat with snare on 4",
+  "tempo": 100,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 6,
+  "name": "On all fours (kick, that is)",
+  "tempo": 123,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 7,
+  "name": "Loose hihats rock beat",
+  "tempo": 119,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 8,
+  "name": "On all fours (snare, that is)",
+  "tempo": 139,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 9,
+  "name": "Echo beat",
+  "tempo": 100,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 10,
+  "name": "Billie Jean",
+  "tempo": 120,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 11,
+  "name": "Tick t-t-Tick hat, tom with snare",
+  "tempo": 93,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 12,
+  "name": "Tick t-t-Tick hihat",
+  "tempo": 108,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 13,
+  "name": "Slow rock beat, Boom Chik Ba-Boom Chik",
+  "tempo": 87,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 14,
+  "name": "Fast loud 1/8th rock beat with tom",
+  "tempo": 125,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 15,
+  "name": "Half time beat 2",
+  "tempo": 86,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 16,
+  "name": "Ba Boom Boom Chik Boom beat with 1/16 shaker",
+  "tempo": 118,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 17,
+  "name": "Ska",
+  "tempo": 91,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 18,
+  "name": "Maggie May",
+  "tempo": 128,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 19,
+  "name": "American Girl",
+  "tempo": 224,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 20,
+  "name": "Purple Haze",
+  "tempo": 109,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 21,
+  "name": "Beast of Burden",
+  "tempo": 101,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 22,
+  "name": "Ticket to Ride",
+  "tempo": 124,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 23,
+  "name": "Honky Tonk Woman",
+  "tempo": 114,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 24,
+  "name": "Tumbling Dice",
+  "tempo": 107,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 25,
+  "name": "1999",
+  "tempo": 119,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 26,
+  "name": "Little Red Corvette",
+  "tempo": 123,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 27,
+  "name": "Motown",
+  "tempo": 113,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 28,
+  "name": "Basic beat with Tambourine",
+  "tempo": 113,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 29,
+  "name": "Kicks on 2 & 4",
+  "tempo": 114,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 30,
+  "name": "Basic beat with ¼ note rides",
+  "tempo": 115,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 31,
+  "name": "Love is a Battlefield",
+  "tempo": 175,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 32,
+  "name": "Loose hihat rock beat, busy kick",
+  "tempo": 114,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 33,
+  "name": "Disco",
+  "tempo": 120,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 34,
+  "name": "Straight ahead beat with 1/16 shaker",
+  "tempo": 120,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 35,
+  "name": "3 against 4 beat",
+  "tempo": 133,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 36,
+  "name": "1/8 note Toms",
+  "tempo": 116,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 37,
+  "name": "60s syncopated beat",
+  "tempo": 114,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 38,
+  "name": "60s rock beat",
+  "tempo": 114,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 39,
+  "name": "Devo",
+  "tempo": 103,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 40,
+  "name": "Soft ballad beat, tick t-t-tick hihats",
+  "tempo": 83,
+  "loud": "Soft",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 41,
+  "name": "Soft ballad beat, shaker",
+  "tempo": 95,
+  "loud": "Soft",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 42,
+  "name": "Soft ballad beat , hihats",
+  "tempo": 95,
+  "loud": "Soft",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 43,
+  "name": "Soft half-time ballad beat",
+  "tempo": 95,
+  "loud": "Soft",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 44,
+  "name": "Soft ballad beat, tambourine on 1/8s",
+  "tempo": 95,
+  "loud": "Soft",
+  "cat": "Rock/Pop 1/8 Note Beats"
+ },
+ {
+  "n": 45,
+  "name": "16s syncopated groove",
+  "tempo": 93,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 46,
+  "name": "What is Hip?",
+  "tempo": 103,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 47,
+  "name": "Funk beat 1",
+  "tempo": 99,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 48,
+  "name": "Funk beat 2",
+  "tempo": 99,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 49,
+  "name": "Funk beat 3",
+  "tempo": 99,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 50,
+  "name": "Take California (breakbeat)",
+  "tempo": 119,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 51,
+  "name": "Busy 1/16 hihat beat with busy soft snare",
+  "tempo": 106,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 52,
+  "name": "1/16 tambourine beat",
+  "tempo": 109,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 53,
+  "name": "Kiss (Prince)",
+  "tempo": 111,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 54,
+  "name": "Basic beat with 1/16 note tambourines",
+  "tempo": 120,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 55,
+  "name": "Tambourines on 1/16s, cowbell syncopation",
+  "tempo": 110,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 56,
+  "name": "Tambourines on 1/16s, kick on fours, snare on 4",
+  "tempo": 114,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 57,
+  "name": "Train beat",
+  "tempo": 100,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 58,
+  "name": "Echo beat",
+  "tempo": 92,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 59,
+  "name": "BOOM Chik boom-BOOM Chik",
+  "tempo": 89,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 60,
+  "name": "1/16 ride Ska",
+  "tempo": 113,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 61,
+  "name": "1/14 hihat beat with 1/16 shakers",
+  "tempo": 117,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 62,
+  "name": "Echo beat 2",
+  "tempo": 112,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 63,
+  "name": "Echo beat 3",
+  "tempo": 118,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 64,
+  "name": "Analog syncopated groove",
+  "tempo": 91,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 65,
+  "name": "Keltneresque 1",
+  "tempo": 100,
+  "loud": "Soft",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 66,
+  "name": "Keltneresque 2",
+  "tempo": 100,
+  "loud": "Soft",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 67,
+  "name": "Half time 1/16 hihat beat",
+  "tempo": 100,
+  "loud": "Soft",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 68,
+  "name": "1/16 shakers, ride on 2 & 4",
+  "tempo": 100,
+  "loud": "Loud",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 69,
+  "name": "Cowbell & triangle",
+  "tempo": 96,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 70,
+  "name": "Cowbell, triangle & shaker",
+  "tempo": 101,
+  "loud": "Med",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 71,
+  "name": "Soft half-time beat, 1/16 shakers, FX snare",
+  "tempo": 100,
+  "loud": "Soft",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 72,
+  "name": "Soft ballad beat, 1/16 shakers",
+  "tempo": 93,
+  "loud": "Soft",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 73,
+  "name": "Soft ballad beat, Hihats",
+  "tempo": 95,
+  "loud": "Soft",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 74,
+  "name": "Soft ballad beat, shakers",
+  "tempo": 95,
+  "loud": "Soft",
+  "cat": "Rock/Pop 1/16 Note Beats"
+ },
+ {
+  "n": 75,
+  "name": "Rosanna",
+  "tempo": 90,
+  "loud": "Loud",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 76,
+  "name": "Relaxed 1/16 note shuffle",
+  "tempo": 83,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 77,
+  "name": "1/16 note swing groove with cowbell and triangle",
+  "tempo": 94,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 78,
+  "name": "Swing groove",
+  "tempo": 96,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 79,
+  "name": "Kick on 2 & 4",
+  "tempo": 104,
+  "loud": "Soft",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 80,
+  "name": "Half swing 16 tambs, busy kick",
+  "tempo": 100,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 81,
+  "name": "Hand Jive",
+  "tempo": 104,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 82,
+  "name": "Double Time",
+  "tempo": 94,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 83,
+  "name": "Up tempo swing groove",
+  "tempo": 106,
+  "loud": "Loud",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 84,
+  "name": "Echo beat",
+  "tempo": 92,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 85,
+  "name": "Mornin’",
+  "tempo": 88,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 86,
+  "name": "New Orleans Funk",
+  "tempo": 110,
+  "loud": "Loud",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 87,
+  "name": "Tom-tom swing",
+  "tempo": 104,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 88,
+  "name": "16 half swing hats, kick on 4s, congas",
+  "tempo": 109,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 89,
+  "name": "Swing conga beat",
+  "tempo": 89,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 90,
+  "name": "Paradiddle",
+  "tempo": 97,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 91,
+  "name": "Analog, triangle shuffle",
+  "tempo": 87,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 92,
+  "name": "Analog groove with boomy kick",
+  "tempo": 94,
+  "loud": "Med",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 93,
+  "name": "Soft swing groove",
+  "tempo": 77,
+  "loud": "Soft",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 94,
+  "name": "Soft swing groove, half time",
+  "tempo": 90,
+  "loud": "Soft",
+  "cat": "1/16 Note Swing Beats"
+ },
+ {
+  "n": 95,
+  "name": "Everybody Wants to Rule the World",
+  "tempo": 110,
+  "loud": "Loud",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 96,
+  "name": "Analog triplets",
+  "tempo": 110,
+  "loud": "Med",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 97,
+  "name": "Triplet hats, busy kick",
+  "tempo": 118,
+  "loud": "Med",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 98,
+  "name": "Triplet train",
+  "tempo": 129,
+  "loud": "Med",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 99,
+  "name": "Echo triplets",
+  "tempo": 120,
+  "loud": "Loud",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 100,
+  "name": "The Wanderer",
+  "tempo": 120,
+  "loud": "Med",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 101,
+  "name": "Slow triplet rock beat",
+  "tempo": 82,
+  "loud": "Med",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 102,
+  "name": "Fast triplets snare",
+  "tempo": 154,
+  "loud": "Med",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 103,
+  "name": "Open hihat rock shuffle",
+  "tempo": 160,
+  "loud": "Loud",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 104,
+  "name": "Rock/blues shuffle",
+  "tempo": 120,
+  "loud": "Med",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 105,
+  "name": "Rock/blues ride shuffle",
+  "tempo": 120,
+  "loud": "Med",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 106,
+  "name": "Triplet Ska",
+  "tempo": 114,
+  "loud": "Med",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 107,
+  "name": "50s triplet ride beat",
+  "tempo": 149,
+  "loud": "Med",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 108,
+  "name": "Slow half-time ride beat with triplet shakers",
+  "tempo": 93,
+  "loud": "Soft",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 109,
+  "name": "Country ballad shuffle",
+  "tempo": 83,
+  "loud": "Soft",
+  "cat": "1/8 Note Triplet Beats"
+ },
+ {
+  "n": 110,
+  "name": "Simple 1/8ths beat (from California Love)",
+  "tempo": 91,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 111,
+  "name": "Simple 1/8ths beat (from Can I kick it)",
+  "tempo": 96,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 112,
+  "name": "Simple 1/8ths beat (from Gin and Juice)",
+  "tempo": 94,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 113,
+  "name": "Simple 1/8ths beat (from Who Am I)",
+  "tempo": 97,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 114,
+  "name": "Simple 1/8ths beat (from How Do U Want It)",
+  "tempo": 93,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 115,
+  "name": "Simple 1/8ths beat (from Nothin’ But a “G” Thang)",
+  "tempo": 95,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 116,
+  "name": "1/8ths beat with simple 1/16 kick (from Halftime)",
+  "tempo": 91,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 117,
+  "name": "1/8ths beat with simple 1/16 kick",
+  "tempo": 94,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 118,
+  "name": "No hihat (from The Message)",
+  "tempo": 100,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 119,
+  "name": "1/8ths hihat with busy kick",
+  "tempo": 99,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 120,
+  "name": "1/8ths hihat with busy kick (from Don’t Believe the Hype)",
+  "tempo": 98,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 121,
+  "name": "1/8ths and busy kick (from Mass Appeal)",
+  "tempo": 95,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 122,
+  "name": "Claps 3 against 4",
+  "tempo": 99,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 123,
+  "name": "1/16s hihat & busy kick (from Black Steel)",
+  "tempo": 88,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 124,
+  "name": "1/8ths hihat & busy kick (from Ambitionz Az a Ridah)",
+  "tempo": 88,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 125,
+  "name": "1/8ths hihat & busy snare (from Rebel Without a Pause)",
+  "tempo": 100,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 126,
+  "name": "Uptempo 1/16 hihats & busy kick",
+  "tempo": 99,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 127,
+  "name": "Fast beat (from B.O.B.)",
+  "tempo": 154,
+  "loud": "Loud",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 128,
+  "name": "Slow 1/8ths (from Hard Knock Life)",
+  "tempo": 77,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 129,
+  "name": "Slow 1/18ths beat (from I Got 5 On it)",
+  "tempo": 87,
+  "loud": "Med",
+  "cat": "Hip Hop"
+ },
+ {
+  "n": 130,
+  "name": "Downtempo beat (from At the River)",
+  "tempo": 68,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 131,
+  "name": "Slow analog swing beat",
+  "tempo": 75,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 132,
+  "name": "1/16ths hihat with FX snare (loosely from 9:25)",
+  "tempo": 86,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 133,
+  "name": "Analog tick-tick-tatick groove",
+  "tempo": 91,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 134,
+  "name": "Analog 1/16th hihats groove",
+  "tempo": 95,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 135,
+  "name": "1/16ths beat with triangle",
+  "tempo": 95,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 136,
+  "name": "1/16th shaker beat with busy kick (from Porcelain)",
+  "tempo": 95,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 137,
+  "name": "Analog 1/ 16th tambourine beat",
+  "tempo": 100,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 138,
+  "name": "Analog rigid 1/16th hihats beat",
+  "tempo": 113,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 139,
+  "name": "Analog basic 1/8 note beat",
+  "tempo": 120,
+  "loud": "Loud",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 140,
+  "name": "Analog classic Pea Soup dance beat",
+  "tempo": 120,
+  "loud": "Loud",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 141,
+  "name": "Analog 1/16 hihat basic beat",
+  "tempo": 123,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 142,
+  "name": "Analog 1/16 hihat with kicks on fours",
+  "tempo": 124,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 143,
+  "name": "Analog fast syncopated 1/16th beat (like Communication Break-down)",
+  "tempo": 125,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 144,
+  "name": "Analog fast 1/16ths beat with snare buildup",
+  "tempo": 130,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 145,
+  "name": "Fast breakbeat (from Da Virus)",
+  "tempo": 130,
+  "loud": "Loud",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 146,
+  "name": "Fast breakbeat (loosely from Out of Control)",
+  "tempo": 131,
+  "loud": "Loud",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 147,
+  "name": "Fast analog breakbeat (from Punk)",
+  "tempo": 139,
+  "loud": "Med",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 148,
+  "name": "Analog fast Pea Soup dance beat",
+  "tempo": 140,
+  "loud": "Loud",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 149,
+  "name": "Fast 1/16 hihat groove with kicks on 4s",
+  "tempo": 110,
+  "loud": "Loud",
+  "cat": "Techno, Electronica, Dance, Analog"
+ },
+ {
+  "n": 150,
+  "name": "Reggae 1",
+  "tempo": 67,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 151,
+  "name": "Reggae 2",
+  "tempo": 62,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 152,
+  "name": "Bossa Nova 1",
+  "tempo": 106,
+  "loud": "Soft",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 153,
+  "name": "Bossa Nova 2",
+  "tempo": 136,
+  "loud": "Soft",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 154,
+  "name": "Samba 1",
+  "tempo": 104,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 155,
+  "name": "Samba 2",
+  "tempo": 86,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 156,
+  "name": "Salsa 1",
+  "tempo": 100,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 157,
+  "name": "Salsa 2",
+  "tempo": 102,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 158,
+  "name": "Salsa 3",
+  "tempo": 96,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 159,
+  "name": "African Highlife",
+  "tempo": 93,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 160,
+  "name": "African Highlife 2",
+  "tempo": 129,
+  "loud": "Loud",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 161,
+  "name": "African Juju",
+  "tempo": 130,
+  "loud": "Loud",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 162,
+  "name": "Zydeco 1",
+  "tempo": 200,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 163,
+  "name": "Zydeco 2",
+  "tempo": 100,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 164,
+  "name": "Latin fusion 1",
+  "tempo": 111,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 165,
+  "name": "Latin fusion 2",
+  "tempo": 96,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 166,
+  "name": "Triplet ride Ska",
+  "tempo": 120,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 167,
+  "name": "Cuban Songo",
+  "tempo": 110,
+  "loud": "Med",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 168,
+  "name": "Middle Eastern Pop",
+  "tempo": 208,
+  "loud": "Loud",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 169,
+  "name": "Congas & shaker",
+  "tempo": 80,
+  "loud": "Soft",
+  "cat": "World, Brazilian, Reggae, Latin"
+ },
+ {
+  "n": 170,
+  "name": "Jazz ride",
+  "tempo": 70,
+  "loud": "Soft",
+  "cat": "Jazz"
+ },
+ {
+  "n": 171,
+  "name": "Swing ride beat, fast",
+  "tempo": 126,
+  "loud": "Soft",
+  "cat": "Jazz"
+ },
+ {
+  "n": 172,
+  "name": "Half time swing ride, fast",
+  "tempo": 126,
+  "loud": "Soft",
+  "cat": "Jazz"
+ },
+ {
+  "n": 173,
+  "name": "Jazz slow ride beat",
+  "tempo": 104,
+  "loud": "Soft",
+  "cat": "Jazz"
+ },
+ {
+  "n": 174,
+  "name": "Moanin’",
+  "tempo": 66,
+  "loud": "Soft",
+  "cat": "Jazz"
+ },
+ {
+  "n": 175,
+  "name": "Slow simple jazz ride",
+  "tempo": 59,
+  "loud": "Soft",
+  "cat": "Jazz"
+ },
+ {
+  "n": 176,
+  "name": "Fast ride swing",
+  "tempo": 115,
+  "loud": "Soft",
+  "cat": "Jazz"
+ },
+ {
+  "n": 177,
+  "name": "1/8th ride, cross-stick on 4s",
+  "tempo": 134,
+  "loud": "Soft",
+  "cat": "Jazz"
+ },
+ {
+  "n": 178,
+  "name": "Medium ride blues",
+  "tempo": 56,
+  "loud": "Soft",
+  "cat": "Jazz"
+ },
+ {
+  "n": 179,
+  "name": "Medium ride blues 2",
+  "tempo": 56,
+  "loud": "Soft",
+  "cat": "Jazz"
+ },
+ {
+  "n": 180,
+  "name": "1/8 note hihats",
+  "tempo": 95,
+  "loud": "Soft",
+  "cat": "Simple counts"
+ },
+ {
+  "n": 181,
+  "name": "1/8 note shakers",
+  "tempo": 95,
+  "loud": "Soft",
+  "cat": "Simple counts"
+ },
+ {
+  "n": 182,
+  "name": "1/8 note tambourines",
+  "tempo": 114,
+  "loud": "Soft",
+  "cat": "Simple counts"
+ },
+ {
+  "n": 183,
+  "name": "1/16 note shakers",
+  "tempo": 115,
+  "loud": "Soft",
+  "cat": "Simple counts"
+ },
+ {
+  "n": 184,
+  "name": "1/16 note hihats",
+  "tempo": 95,
+  "loud": "Soft",
+  "cat": "Simple counts"
+ },
+ {
+  "n": 185,
+  "name": "Analog groove, routed through guitar effects",
+  "tempo": 91,
+  "loud": "Loud",
+  "cat": "Processed Drumbeats"
+ },
+ {
+  "n": 186,
+  "name": "Rock beat, routed through guitar effects",
+  "tempo": 124,
+  "loud": "Loud",
+  "cat": "Processed Drumbeats"
+ },
+ {
+  "n": 187,
+  "name": "Dance beat, routed through guitar effects",
+  "tempo": 120,
+  "loud": "Loud",
+  "cat": "Processed Drumbeats"
+ },
+ {
+  "n": 188,
+  "name": "Analog funk beat, routed through guitar effects",
+  "tempo": 100,
+  "loud": "Loud",
+  "cat": "Processed Drumbeats"
+ },
+ {
+  "n": 189,
+  "name": "Hard rock beat, routed through guitar effects",
+  "tempo": 104,
+  "loud": "Loud",
+  "cat": "Processed Drumbeats"
+ }
+]

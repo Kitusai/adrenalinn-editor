@@ -1,0 +1,1712 @@
+[
+ {
+  "n": 0,
+  "name": "Clean Fender Bassman",
+  "effect": "Boost",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Clean Tones",
+  "desc": "A warm, general-purpose clean tone with sparkling highs and warm lows. Press EFFECT to boost it into overdrive."
+ },
+ {
+  "n": 1,
+  "name": "Clean Fender Deluxe Reverb",
+  "effect": "Boost",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Clean Tones",
+  "desc": "Sparking treble. Press EFFECT to boost it into overdrive."
+ },
+ {
+  "n": 2,
+  "name": "Clean Fender Twin Reverb",
+  "effect": "Tremolo",
+  "pdl1": "Volume",
+  "pdl2": "Trem Speed",
+  "cat": "Clean Tones",
+  "desc": "A very intense treble that extends further into the mids than the Deluxe Reverb. Press EFFECT for 1/8 note beat-synced tremolo."
+ },
+ {
+  "n": 3,
+  "name": "Clean Fender Champ",
+  "effect": "Boost",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Clean Tones",
+  "desc": "The classic practice amp that ended up being used for a whole lot more than practice. Press EFFECT to boost it into overdrive."
+ },
+ {
+  "n": 4,
+  "name": "Vox AC-30 warm",
+  "effect": "Wah Pdl On",
+  "pdl1": "Volume",
+  "pdl2": "Wah Pedal",
+  "cat": "Clean Tones",
+  "desc": "The classic British amp from the 60s forward, here showing off its warm tone. Connect a MIDI expression foot pedal and press EFFECT to make it a wah pedal."
+ },
+ {
+  "n": 5,
+  "name": "Vox AC-30 twang",
+  "effect": "Talk Box",
+  "pdl1": "Volume",
+  "pdl2": "Trem Depth",
+  "cat": "Clean Tones",
+  "desc": "Here’s a more twangy Beatles or early Stones tone from the AC30. Press EFFECT for a Talk Box effect."
+ },
+ {
+  "n": 6,
+  "name": "Jazz Chorus",
+  "effect": "Chorus",
+  "pdl1": "Volume",
+  "pdl2": "Reverb Vol",
+  "cat": "Clean Tones",
+  "desc": "Clear, shimmering highs. Press EFFECT for the amp’s classic chorus."
+ },
+ {
+  "n": 7,
+  "name": "RLD Crisp",
+  "effect": "Comp",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Clean Tones",
+  "desc": "Our custom amp nails that 60s British Invasion twang tone. Press EFFECT to add sustain through compression."
+ },
+ {
+  "n": 8,
+  "name": "RLD Hollow",
+  "effect": "Talk Box",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Clean Tones",
+  "desc": "This custom amp gives a unique and distinctive hollow sound all its own. Press EFFECT for a Talk Box effect."
+ },
+ {
+  "n": 9,
+  "name": "RLD Bite",
+  "effect": "Auto wah",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Clean Tones",
+  "desc": "This custom amp delivers a treble bite and tight bass. Press EFFECT for an auto filter effect."
+ },
+ {
+  "n": 10,
+  "name": "RLD Neck Pickup",
+  "effect": "Tremolo",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Clean Tones",
+  "desc": "This exaggerated custom tone has way, way too much resonant treble and not an ounce of midrange. Great for a Strat neck pickup, like the guitar tone in the Stones’ Midnight Rambler. Press EFFECT for 1/8 note beat-synched tremolo."
+ },
+ {
+  "n": 11,
+  "name": "Budda Twinmaster",
+  "effect": "Boost",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Clean Tones",
+  "desc": "With similarities to a Deluxe Reverb, this contemporary boutique combo amp gives a great sparkling, natural tone. Press EFFECT to boost it into overdrive."
+ },
+ {
+  "n": 12,
+  "name": "Gallien-Krueger 800RB Bass Amp",
+  "effect": "Filter Trem",
+  "pdl1": "Volume",
+  "pdl2": "Trem Speed",
+  "cat": "Clean Tones",
+  "desc": "This coveted (and heavy) bass amp has an extraordinary range of tones that you don’t normally find in guitar amps, so it’s good for exaggerated tones like this one—a mid boost setting that’s reminiscent of the highly resonant MRB (mid range boost) switch on some old Vox amps. Press EFFECT for 1/8 note beat-synced filter tremolo."
+ },
+ {
+  "n": 13,
+  "name": "Soft Jazz Tone",
+  "effect": "Chorus",
+  "pdl1": "Volume",
+  "pdl2": "Reverb Vol",
+  "cat": "Clean Tones",
+  "desc": "Using our clean preamp model, this jazz tone has a warm and even tone with breathy highs well beyond a guitar speaker’s range. Press EFFECT to bring in a Roland-style chorus."
+ },
+ {
+  "n": 14,
+  "name": "Direct Console Tone",
+  "effect": "Chorus",
+  "pdl1": "Volume",
+  "pdl2": "Reverb Vol",
+  "cat": "Clean Tones",
+  "desc": "This setting of our clean preamp model gives an almost acoustic sound. Press EFFECT to add chorus."
+ },
+ {
+  "n": 15,
+  "name": "Fender Bassman",
+  "effect": "Boost+Delay",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "The classic bass amp that guitarists decided was actually the classic blues guitar amp. Press EFFECT for more overdrive plus a little ¼ note beat-synced delay."
+ },
+ {
+  "n": 16,
+  "name": "Fender Deluxe Reverb",
+  "effect": "Comp+Delay",
+  "pdl1": "Volume",
+  "pdl2": "Bass",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "Another classic blues amp, the singing treble makes for great solos, particularly on the neck pickup. Press EFFECT to add pre-distortion compression and ¼ note beat-synced delay."
+ },
+ {
+  "n": 17,
+  "name": "Fender Twin",
+  "effect": "Rotary",
+  "pdl1": "Volume",
+  "pdl2": "Rotary Spd",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "An intense tone that really cuts through on blues solos. Press EFFECT for rotary speaker. (Connect a MIDI foot expression pedal to vary the speed of rotation.)"
+ },
+ {
+  "n": 18,
+  "name": "Fender Tweed Deluxe",
+  "effect": "Stereo Delay",
+  "pdl1": "Volume",
+  "pdl2": "Stereo Width",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "A solid midrange distortion that likes a bridge humbucker. Press EFFECT for a tight stereo delay."
+ },
+ {
+  "n": 19,
+  "name": "Fender Champ",
+  "effect": "Talk Box",
+  "pdl1": "Volume",
+  "pdl2": "Resonance",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "This classic practice amp’s little speaker gives a solid midrange, fuzzier highs and not much bass. A “character actor” that comes in handy when you want a different sound. Press EFFECT for a 60s talk box effect."
+ },
+ {
+  "n": 20,
+  "name": "Vox AC30",
+  "effect": "Rotary",
+  "pdl1": "Volume",
+  "pdl2": "Rotary Spd",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "Everybody loves this old Vox classic. This setting is great for bridge pickup chords on the low strings, but makes for sweet solos as well. Press EFFECT to add rotary speaker."
+ },
+ {
+  "n": 21,
+  "name": "Vox AC15",
+  "effect": "Wah Pdl On",
+  "pdl1": "Volume",
+  "pdl2": "Wah Pedal",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "The AC30’s little brother, this one gives a solid mid tone for crunch chords. Connect a MIDI expression foot pedal and press EFFECT to make it a wah pedal."
+ },
+ {
+  "n": 22,
+  "name": "Mesa Boogie Mark IIc",
+  "effect": "Boost",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "The original pro high-gain amp in a small package, this setting works great for bridge hum bucking chords. Press EFFECT to take it into high-gain solo heaven."
+ },
+ {
+  "n": 23,
+  "name": "Budda Twinmaster",
+  "effect": "Touch Filter",
+  "pdl1": "Volume",
+  "pdl2": "Filt Reson",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "A very present tone with an open high end, this one makes for sensitive solos. Press EFFECT to add our unique touch filter, which sets the filter tone for each note based on the note’s loudness and holds that tone until the next note."
+ },
+ {
+  "n": 24,
+  "name": "Matchless Chieftain",
+  "effect": "Tremolo",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "The coveted modern boutique amp. This setting gives a sweet tone when played softly and a solid distortion when you dig in. Press EFFECT for an 1/8 note beat-synced tremolo."
+ },
+ {
+  "n": 25,
+  "name": "RLD Crisp",
+  "effect": "Stereo Dly",
+  "pdl1": "Volume",
+  "pdl2": "Stereo Width",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "This RLD custom model gives an exaggerated 60s tone reminiscent of an AC30 with console EQ. Press EFFECT for a short delay split into stereo."
+ },
+ {
+  "n": 26,
+  "name": "RLD Hollow",
+  "effect": "Auto Wah",
+  "pdl1": "Volume",
+  "pdl2": "Wah Depth",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "This RLD custom model gives a unique hollow sound like a small amp in a brick room. Press EFFECT for an auto filter sound in which the filter rises and falls at fixed rates. Adjust SPEED to vary those rates."
+ },
+ {
+  "n": 27,
+  "name": "RLD Bite",
+  "effect": "Touch Filter",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "This RLD custom model boosts the upper mids before the distortion then cuts the highs after it, resulting in a great solo treble bite and sustain. Press EFFECT for our unique touch filter and ¼ note beat-synced delay. The touch filter sets a unique filter tone for each note based on the note’s loudness, and holds that tone until you play the next one."
+ },
+ {
+  "n": 28,
+  "name": "RLD Neck Pickup",
+  "effect": "Tremolo",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "This RLD custom model’s treble goes to 12! Try the neck or both pickups on a Les Paul for Freddy King’s solo tone, a tone with such intense treble that you often hear the harmonics of high solo notes more than the fundamental. Or use a bridge humbucker for Jimmy Page’s lead tone on Communication Breakdown."
+ },
+ {
+  "n": 29,
+  "name": "RLD Solid",
+  "effect": "Touch Flangr",
+  "pdl1": "Volume",
+  "pdl2": "Talk Pedal",
+  "cat": "Classic Amps, Cranked a Little",
+  "desc": "This RLD custom model is sort of like a tweed Fender Deluxe with intentionally limited frequency range for a more boxy sound. Great solid sound for bridge chords. Press EFFECT for our unique touch flanger, which selects a unique flanger tone for each note based on the note’s loudness, and holds that tone until you play the next note."
+ },
+ {
+  "n": 30,
+  "name": "Marshall Plexi, cranked",
+  "effect": "Auto Wah",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Classic Combo Amps & Stacks, Cranked a Lot",
+  "desc": "Eric Clapton’s great 70s live tone, as used on Crossroads and other classics. Also does a good job of getting Mark Knopfler’s Les Paul neck pickup solo tone. The Marshall Plexi is amazingly expressive with its characteristic growl and ability to move from clear tones to full distortion just by playing a little harder. Press EFFECT for a wah-wah without the pedal; the rise and fall times for the wah sound are fixed but can be adjusted with the Speed control."
+ },
+ {
+  "n": 31,
+  "name": "Marshall Plexi, less cranked",
+  "effect": "Tremolo",
+  "pdl1": "Volume",
+  "pdl2": "Trem Speed",
+  "cat": "Classic Combo Amps & Stacks, Cranked a Lot",
+  "desc": "Another great Marshall tone firmly imbedded in our memory. This one’s great for solid bridge humbucker chords like in Foreigner’s “Hot Blooded\". Press EFFECT for 1/8 note beat-synced tremolo."
+ },
+ {
+  "n": 32,
+  "name": "Marshall JTM45",
+  "effect": "Auto Wah",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Classic Combo Amps & Stacks, Cranked a Lot",
+  "desc": "The precursor to the Plexi, this amp is closer in tone to the 59 Fender Bassman upon which it was based. Compared to the Plexi, it has more bass and less mids for an overall rounder tone. Press EFFECT for a wah-wah without the pedal; the rise and fall times for the wah sound are fixed but can be adjusted with the Speed control."
+ },
+ {
+  "n": 33,
+  "name": "Marshall JTM45, Hendrix Tone",
+  "effect": "UniVibe",
+  "pdl1": "Volume",
+  "pdl2": "Vibe Speed",
+  "cat": "Classic Combo Amps & Stacks, Cranked a Lot",
+  "desc": "Plug in a strat with the neck pickup to get Jimi’s classic live tone as heard on “Band of Gypsies”. Press EFFECT to add his Uni-Vibe sound."
+ },
+ {
+  "n": 34,
+  "name": "Marshall Plexi, from AdrenaLinn II",
+  "effect": "Auto Wah",
+  "pdl1": "Volume",
+  "pdl2": "Filter Reson",
+  "cat": "Classic Combo Amps & Stacks, Cranked a Lot",
+  "desc": "Our AdrenaLinn II version of the Plexi. We kept this one around because a lot of customers liked it. A Plexi with a slightly different personality. Press EFFECT for another unique touch filter sound; in this case each note causes the filter to sweep down from a peak. Again, adjust rise and fall times to taste with the Speed control."
+ },
+ {
+  "n": 35,
+  "name": "Vox AC30",
+  "effect": "Fixed Wah",
+  "pdl1": "Volume",
+  "pdl2": "Wah Pedal",
+  "cat": "Classic Combo Amps & Stacks, Cranked a Lot",
+  "desc": "Brian May’s classic tone from the magic Queen recordings. Connect a MIDI expression foot pedal and press EFFECT to make it a wah pedal. Or forget the expression pedal and press EFFECT for a lower-mid boost."
+ },
+ {
+  "n": 36,
+  "name": "Hiwatt DR-103",
+  "effect": "Touch Filter",
+  "pdl1": "Volume",
+  "pdl2": "Filter Reson",
+  "cat": "Classic Combo Amps & Stacks, Cranked a Lot",
+  "desc": "One of Pete Townsend’s dynamic tones from the early Who records. To digress a little, isn’t it amazing that a guy so well known for the impact his lyrical ideas have had on culture should also be so well-known for his musical ideas and guitar sounds. Jeez--most people strive to good at just one thing. Press EFFECT for our unique touch filter, inspired in part by Townsend’s innovative use of resonant synth filters on guitar."
+ },
+ {
+  "n": 37,
+  "name": "Boogie Mark IIc",
+  "effect": "Flanger",
+  "pdl1": "Volume",
+  "pdl2": "Flngr Speed",
+  "cat": "Classic Combo Amps & Stacks, Cranked a Lot",
+  "desc": "It seems everybody in the 70s was carrying these little powerhouses into recording sessions for their versatility-to-size ratio and very solid mid-centric solo tone. Press EFFECT for a 4-bar, beat-synched flanger."
+ },
+ {
+  "n": 38,
+  "name": "Matchless Chieftain",
+  "effect": "Rotary",
+  "pdl1": "Volume",
+  "pdl2": "Rotary Spd",
+  "cat": "Classic Combo Amps & Stacks, Cranked a Lot",
+  "desc": "The coveted modern boutique amp, cranked. This setting gives a solid and smooth overdrive with strong mids and pronounced treble articulation. Press EFFECT for a slow Leslie. Connect MIDI foot expression pedals to control volume and rotary speed."
+ },
+ {
+  "n": 39,
+  "name": "Fender Bassman",
+  "effect": "Auto Wah",
+  "pdl1": "Volume",
+  "pdl2": "Delay",
+  "cat": "Classic Combo Amps & Stacks, Cranked a Lot",
+  "desc": "Don’t forget that the 59 Fender Bassman was the model for Marshall’s first amps. This setting delivers full power chords, doesn’t turn single coil pickups into humbuckings, and cleans up nicely when you back off the volume. Press EFFECT for auto wah. Connect MIDI expression foot pedals for volume control and to add 1/16 note beat-synced delay."
+ },
+ {
+  "n": 40,
+  "name": "Marshall JCM800",
+  "effect": "Flanger",
+  "pdl1": "Scoop Mid",
+  "pdl2": "Flngr speed",
+  "cat": "High Gain Tones",
+  "desc": "Marshall’s first high gain amp, for that 80s metal sound. Press EFFECT for a slow flanger. Connect a MIDI expression pedal to scoop out the mids or change the speed of the flanger."
+ },
+ {
+  "n": 41,
+  "name": "Marshall JCM2000",
+  "effect": "Randm Filter",
+  "pdl1": "Scoop Mid",
+  "pdl2": "Randm Spd",
+  "cat": "High Gain Tones",
+  "desc": "Marshall’s current high-gain line with the lead channel modeled. This setting yields a full and warm lead tone. Press EFFECT for our unique beat-synched random filter at 1/8 notes. Connect MIDI expression pedals to scoop out the mids or change the speed of the random filter to 1/16 notes."
+ },
+ {
+  "n": 42,
+  "name": "Boogie Dual Rectifier",
+  "effect": "Delay",
+  "pdl1": "Add Mid",
+  "pdl2": "Delay Time",
+  "cat": "High Gain Tones",
+  "desc": "A powerful, full, warm, marvelous scooped-mid high-gain tone. Press EFFECT to add ¼ note beat-synced delay. Connect MIDI expression pedals to un-scoop the mids or sweep the delay time through a range of beat-synced values up to 1/16 notes."
+ },
+ {
+  "n": 43,
+  "name": "Soldano SLO-100",
+  "effect": "Filter Sweep",
+  "pdl1": "Scoop Mid",
+  "pdl2": "Sweep Spd",
+  "cat": "High Gain Tones",
+  "desc": "This amp seems to give just the right balance of frequencies for crunch or high-gain solo playing. Press EFFECT for a beat-synced wah- style filter sweeping up and down every 4 measures. Connect MIDI expression pedals to scoop out the mids or vary the speed of the filter sweep all the way up to 1/16 notes."
+ },
+ {
+  "n": 44,
+  "name": "Bogner Uberschall",
+  "effect": "Rotary fast",
+  "pdl1": "Scoop Mid",
+  "pdl2": "Rotary Spd",
+  "cat": "High Gain Tones",
+  "desc": "This amp has a nice high-end sizzle and maintains a very focused tone at high gain. We’re only using a drive setting of 35 here. Try it up around 80 to really cut loose. Pressing EFFECT adds a fast Leslie sound. Connect MIDI expression pedals to scoop out the mids or bring the Leslie down to slow speed."
+ },
+ {
+  "n": 45,
+  "name": "Diezel VH4",
+  "effect": "Auto Wah",
+  "pdl1": "Scoop Mid",
+  "pdl2": "Delay Vol",
+  "cat": "High Gain Tones",
+  "desc": "A very forgiving high-gain tone with solid mids, great for both solo and crunch work. Press EFFECT for a wah sound that rises and falls with each note. Adjust the Speed parameter to vary the rise and fall times. Connect MIDI expression pedals to scoop out the mids or bring in a tight 30ms delay."
+ },
+ {
+  "n": 46,
+  "name": "ENGL Powerball",
+  "effect": "Touch Flanger",
+  "pdl1": "Delay Vol",
+  "pdl2": "Flanger Peak",
+  "cat": "High Gain Tones",
+  "desc": "A fine German high-gain design played by the likes of Richie Blackmore and Steve Morse. Press EFFECT for our Touch Flanger, a flanger that opens and closes with every note. Connect MIDI expression pedals to bring in an 1/8 note beat-synced delay or make the Touch Flanger more intense."
+ },
+ {
+  "n": 47,
+  "name": "Peavey 5150 MkII",
+  "effect": "Flanger",
+  "pdl1": "Flngr Speed",
+  "pdl2": "Flngr Peak",
+  "cat": "High Gain Tones",
+  "desc": "A fine high-gain amp from Peavey, the result of collaboration with Eddie Van Halen. This setting delivers a sharp mid edge to solos. Press EFFECT for a 4-measure beat-synced flanger before the amp. Connect MIDI expression pedals to vary the flanger speed up to ¼ notes or make the flanger sound more intense."
+ },
+ {
+  "n": 48,
+  "name": "Bogner Ecstasy",
+  "effect": "Touch Wah",
+  "pdl1": "Delay Vol",
+  "pdl2": "Reverb Vol",
+  "cat": "High Gain Tones",
+  "desc": "This amp’s design lends itself to the Marshall Plexi sound but with high gain. Not a bad Eddie Van Halen tone. Press EFFECT for our Touch Wah, like a wah pedal that instantly moves to a new position for each note proportional to the note’s loudness, and holds that position until the next note. MIDI expression pedals control the delay and reverb volume."
+ },
+ {
+  "n": 49,
+  "name": "RLD Sizzle",
+  "effect": "Random Flngr",
+  "pdl1": "Flngr Speed",
+  "pdl2": "Flngr Peak",
+  "cat": "High Gain Tones",
+  "desc": "This RLD custom high gain model delivers very present solo or crunch tone with great definition, scooped mid and a pronounced high- end resonance that earned it the moniker “Sizzle”. Press EFFECT for our unique 1/16 note random flanger. Connect MIDI foot expression pedals to vary the random flanger speed down to 1/8 notes and to increase its intensity."
+ },
+ {
+  "n": 50,
+  "name": "Fuzz Tone",
+  "effect": "Up-Dn Filter",
+  "pdl1": "Filter Reson",
+  "pdl2": "Delay Vol",
+  "cat": "Distortion Boxes",
+  "desc": "Classic 60s fuzz tone, popularized on hits like “American Woman”. Press EFFECT to add a synthesizer filter that rises and falls with every note. Adjust the Speed control to vary the rise and fall time. Connect MIDI foot expression pedals to vary the resonance of the filter effect and the volume of a 30 ms delay."
+ },
+ {
+  "n": 51,
+  "name": "Octave Fuzz",
+  "effect": "Fuzz on/off",
+  "pdl1": "Delay Vol",
+  "pdl2": "Reverb Vol",
+  "cat": "Distortion Boxes",
+  "desc": "The classic octave fuzz effect used by Hendrix on his solo for Purple Haze, in which notes resonant at one octave above the note you play. The effect works best using the neck pickup and for solo notes played on the G, B and High E strings above around the 7 fret."
+ },
+ {
+  "n": 52,
+  "name": "Acoustic 360",
+  "effect": "Parametric EQ",
+  "pdl1": "Boost level",
+  "pdl2": "Boost Freq",
+  "cat": "Bass Amps",
+  "desc": "The ubiquitous 70s live performance amp with the 18” folded horn cabinet, which lent a particular character to the upper bass frequencies. This preset celebrates one of the amp’s more popular tones."
+ },
+ {
+  "n": 53,
+  "name": "Ampeg SVT",
+  "effect": "Parametric EQ",
+  "pdl1": "Boost level",
+  "pdl2": "Boost Freq",
+  "cat": "Bass Amps",
+  "desc": "Another extremely popular amp of the 60s and 70s, using in this model their 8 x 10” cabinet for a tight and responsive bass tone."
+ },
+ {
+  "n": 54,
+  "name": "Gallien-Krueger 800RB",
+  "effect": "Parametric EQ",
+  "pdl1": "Boost level",
+  "pdl2": "Boost Freq",
+  "cat": "Bass Amps",
+  "desc": "An extremely versatile amp that could deliver just about any tone at just about any volume. This preset presents one of its more popular tones."
+ },
+ {
+  "n": 55,
+  "name": "SWR SM-500",
+  "effect": "Parametric EQ",
+  "pdl1": "Boost level",
+  "pdl2": "Boost Freq",
+  "cat": "Bass Amps",
+  "desc": "A very popular amp cherished by professionals everywhere for its high quality and versatile tone. This preset presets a very clear, almost acoustic or console-direct tone."
+ },
+ {
+  "n": 56,
+  "name": "Fender Bassman",
+  "effect": "Parametric EQ",
+  "pdl1": "Boost level",
+  "pdl2": "Boost Freq",
+  "cat": "Bass Amps",
+  "desc": "Surprise—the Bassman is a fine bass amp too."
+ },
+ {
+  "n": 57,
+  "name": "Marshall JCM45",
+  "effect": "Parametric EQ",
+  "pdl1": "Boost level",
+  "pdl2": "Boost Freq",
+  "cat": "Bass Amps",
+  "desc": "Try out your Jack Bruce overdriven bass parts!"
+ },
+ {
+  "n": 58,
+  "name": "Funk Bass",
+  "effect": "Auto Filter",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Bass Amps",
+  "desc": "Resurrect your thumb-thumping and finger-popping skills for this auto-filter funk sound. Press the EFFECT switch to turn the auto-filter on/off. Connect MIDI foot expression pedals to control both overall volume and the level of a beat-synced dotted 1/8 note delay."
+ },
+ {
+  "n": 59,
+  "name": "Fretless Bass",
+  "effect": "Auto Filter",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Bass Amps",
+  "desc": "This slow-opening filter gives a sound reminiscent of how notes played on a fretless bass have a gradual opening of the tone after the start. Connect MIDI foot expression pedals to control both overall volume and the level of a 30 ms delay."
+ },
+ {
+  "n": 60,
+  "name": "1/8 Note Tremolo",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Trem Speed",
+  "cat": "Tremolo & Pan",
+  "desc": "Classic tremolo, now with perfectly synced 1/8 notes"
+ },
+ {
+  "n": 61,
+  "name": "1/8 Note Triplet Tremolo",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Trem Speed",
+  "cat": "Tremolo & Pan",
+  "desc": "Classic tremolo, now with perfectly synced 1/8 note triplets"
+ },
+ {
+  "n": 62,
+  "name": "1/16 Note Tremolo",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Trem Speed",
+  "cat": "Tremolo & Pan",
+  "desc": "Classic tremolo, now with perfectly synced 1/16 notes"
+ },
+ {
+  "n": 63,
+  "name": "1/8 Note Pulse Tremolo",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Trem Depth",
+  "cat": "Tremolo & Pan",
+  "desc": "Like classic tremolo except the sound switches on and off. This preset uses our own RLD Bite amp model, overdriven."
+ },
+ {
+  "n": 64,
+  "name": "Panning Note Mangler",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Pan Depth",
+  "cat": "Tremolo & Pan",
+  "desc": "The left side has 1/8 note pulse tremolo and the right has the left signal delayed by one 1/16 note. This results in a weird auto-pan caused by the right side echoing the left side whenever it switches off."
+ },
+ {
+  "n": 65,
+  "name": "1/16 Note Auto-Pan",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Pan Depth",
+  "cat": "Tremolo & Pan",
+  "desc": "Classic auto-pan, now moving in perfectly synced 1/16 notes"
+ },
+ {
+  "n": 66,
+  "name": "1/8 Note Hard-Switch Auto Pan",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Pan Depth",
+  "cat": "Tremolo & Pan",
+  "desc": "This Marshall Plexi tone switches between the speakers on perfectly synced 1/8 notes."
+ },
+ {
+  "n": 67,
+  "name": "1/16 Note Stereo Spikes",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Mod Depth",
+  "cat": "Tremolo & Pan",
+  "desc": "The left side uses 1/8 note downswept sawtooth tremolo, which turns the sound into sharp volume “spikes”. The right side is the same thing delayed by a 1/16 note, giving an auto-pan sound. The resulting movement of these spikes superimposes a compelling pattern over normal sustained or arpeggiated chords."
+ },
+ {
+  "n": 68,
+  "name": "1/16 Note Stereo Swells",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Mod Depth",
+  "cat": "Tremolo & Pan",
+  "desc": "Like #67 but in this case the sawtooth wave moves up instead of down. The left side uses 1/8 note upswept sawtooth tremolo, which turns the sound into short volume swells. The right side delays the left by a 1/16 note for an auto-pan sound. Like #67, it adds a fascinating element to normal sustained or arpeggiated chords."
+ },
+ {
+  "n": 69,
+  "name": "Hall of Swells",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Mod Depth",
+  "cat": "Tremolo & Pan",
+  "desc": "Playing simple sustained arpeggios sends heavenly swells of volume flying all around the speakers. It’s simply a ¼ note upswept sawtooth tremolo with a dotted 8th note delay, panned to stereo."
+ },
+ {
+  "n": 70,
+  "name": "Hall of Overdriven Swells",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Tremolo & Pan",
+  "desc": "Same as #69 with overdriven amp RLD Bite."
+ },
+ {
+  "n": 71,
+  "name": "Auto Pan & Delay",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Pan Depth",
+  "cat": "Tremolo & Pan",
+  "desc": "A simple 1 Measure Triplet auto pan (3 sweeps in 2 measures) with a dotted 1/8 note delay following it around the speakers."
+ },
+ {
+  "n": 72,
+  "name": "Trading Fours",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Pan Depth",
+  "cat": "Tremolo & Pan",
+  "desc": "This Marshall tone switches between the speakers every 4 measures. Trade solos with yourself!"
+ },
+ {
+  "n": 73,
+  "name": "1/8 Note Filter Tremolo",
+  "effect": "Effect On/Off",
+  "pdl1": "Mod Depth",
+  "pdl2": "Resonance",
+  "cat": "Filter Tremolo",
+  "desc": "Similar to classic tremolo except that the frequency of a synthesizer filter moves up and down on perfect 1/8 notes instead of volume."
+ },
+ {
+  "n": 74,
+  "name": "1/8 Note Triplet Filter Tremolo",
+  "effect": "Effect On/Off",
+  "pdl1": "Mod Depth",
+  "pdl2": "Resonance",
+  "cat": "Filter Tremolo",
+  "desc": "Similar to classic tremolo except that the frequency of a synthesizer filter moves up and down on perfect 1/8 note triplets instead of volume."
+ },
+ {
+  "n": 75,
+  "name": "1/16 Note Filter Tremolo",
+  "effect": "Effect On/Off",
+  "pdl1": "Mod Depth",
+  "pdl2": "Resonance",
+  "cat": "Filter Tremolo",
+  "desc": "Similar to classic tremolo except that frequency of a synthesizer filter moves up and down on perfect 1/16 notes instead of volume."
+ },
+ {
+  "n": 76,
+  "name": "1/8 Note Filter Tremolo & Delay",
+  "effect": "Effect On/Off",
+  "pdl1": "Mod Depth",
+  "pdl2": "Resonance",
+  "cat": "Filter Tremolo",
+  "desc": "Same as #73 except with dotted 1/8 note delay. The delay provides an appealing syncopated compliment to the pulsing filter."
+ },
+ {
+  "n": 77,
+  "name": "Ping-Pong Filter Tremolo",
+  "effect": "Effect On/Off",
+  "pdl1": "Stereo Width",
+  "pdl2": "Resonance",
+  "cat": "Filter Tremolo",
+  "desc": "This sounds like auto-panning stereo filters, but it’s actually just 1/8 note filter tremolo on the left side with the same signal delayed by a 1/16 note on the right."
+ },
+ {
+  "n": 78,
+  "name": "1 Bar Sweeping Notch Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Delay Vol",
+  "pdl2": "Resonance",
+  "cat": "Filter Tremolo",
+  "desc": "Also called a “band reject” filter, a notch filter reduces the volume of a specific frequency band. When swept, it has a sound like a phaser (phase shifter), but more subtle."
+ },
+ {
+  "n": 79,
+  "name": "1/4 Note Sweeping Notch Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Delay Vol",
+  "pdl2": "Resonance",
+  "cat": "Filter Tremolo",
+  "desc": "Same as #78 but with a ¼ note sweep and dotted 1/8 note delay."
+ },
+ {
+  "n": 80,
+  "name": "4 Bar Sweeping Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Delay Vol",
+  "pdl2": "Resonance",
+  "cat": "Filter Tremolo",
+  "desc": "This 2 pole lowpass filter (as used in the classic Oberheim keyboard synths) sweeps up & down once every 4 bars."
+ },
+ {
+  "n": 81,
+  "name": "1/8 Note Filter Spikes",
+  "effect": "Effect On/Off",
+  "pdl1": "Mod Depth",
+  "pdl2": "Delay Vol",
+  "cat": "Filter Tremolo",
+  "desc": "The downswept synthesizer filter turns your guitar into repeating 1/8 note “spikes”. This is done by using a downswept sawtooth wave to modulate the filter frequency."
+ },
+ {
+  "n": 82,
+  "name": "Ping-Pong Filter Spikes",
+  "effect": "Effect On/Off",
+  "pdl1": "Mod Depth",
+  "pdl2": "Delay Vol",
+  "cat": "Filter Tremolo",
+  "desc": "Same as #81 except with the addition of dotted 1/8 note delay for rhythmic syncopation."
+ },
+ {
+  "n": 83,
+  "name": "1/4 Note Filter Swells",
+  "effect": "Effect On/Off",
+  "pdl1": "Delay Vol",
+  "pdl2": "Resonance",
+  "cat": "Filter Tremolo",
+  "desc": "The repeating upswept synthesizer filter turns your guitar into repeating 1/8 note “filter swells”. This is done by using an upswept sawtooth wave to modulate the filter frequency. A dotted 1/8 note delay rounds out the effect."
+ },
+ {
+  "n": 84,
+  "name": "Swept Notch Filter, Amp’d",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "Mod Speed",
+  "cat": "Filter Tremolo",
+  "desc": "This notch filter sweeps up & down every ¼ note, which when placed before our AC30 model created a sound similar to a Univibe."
+ },
+ {
+  "n": 85,
+  "name": "Swept Wah High Gain Solo",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "Mod Speed",
+  "cat": "Filter Tremolo",
+  "desc": "This high-gain Bogner Uberschall solo tone is complimented by a wah pedal slowly sweeping up and down every 4 bars. But the unique sound is produced by placing the wah after the amp and blending equal parts wah and un-wahed amp tone."
+ },
+ {
+  "n": 86,
+  "name": "4 Bar Flanger",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "Speed",
+  "cat": "Flanger & Chorus",
+  "desc": "The classic slow flanger sound, sweeping exactly every 4 measures."
+ },
+ {
+  "n": 87,
+  "name": "1 Bar Flanger",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "Speed",
+  "cat": "Flanger & Chorus",
+  "desc": "The classic flanger sound, sweeping once every measure."
+ },
+ {
+  "n": 88,
+  "name": "1 Bar Flanger & delay",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "Speed",
+  "cat": "Flanger & Chorus",
+  "desc": "Same as #86 except with dotted 1/8 note delay"
+ },
+ {
+  "n": 89,
+  "name": "Classic Chorus",
+  "effect": "Effect On/Off",
+  "pdl1": "Delay Vol",
+  "pdl2": "Reverb Vol",
+  "cat": "Flanger & Chorus",
+  "desc": "The classic chorus sound, sweeping every ½ note"
+ },
+ {
+  "n": 90,
+  "name": "Deep Chorus",
+  "effect": "Effect On/Off",
+  "pdl1": "Delay Vol",
+  "pdl2": "Reverb Vol",
+  "cat": "Flanger & Chorus",
+  "desc": "Same as #89 but with deeper effect"
+ },
+ {
+  "n": 91,
+  "name": "Gently Weeping Guitar",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Flanger & Chorus",
+  "desc": "On the Beatles’ While My Guitar Gently Weeps , Eric Clapton’s Marshall recording was post-processed with reel flanging as described above . We simulate this sound by running a Marshall Plexi’s output into our Deep Chorus effect, and get the up & down modulation synced to ½ notes as a bonus."
+ },
+ {
+  "n": 92,
+  "name": "High Gain Chorus Solo",
+  "effect": "Effect On/Off",
+  "pdl1": "Stereo Width",
+  "pdl2": "Delay Vol",
+  "cat": "Flanger & Chorus",
+  "desc": "Similar to #91 but using a high-gain Soldano lead tone"
+ },
+ {
+  "n": 93,
+  "name": "High Gain Flanger Solo",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Flanger & Chorus",
+  "desc": "Here’s a 4-bar flanging running though a high-gain Soldano tone."
+ },
+ {
+  "n": 94,
+  "name": "Rotary Slow",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Speed",
+  "cat": "Rotary, Vibrato & Univibe",
+  "desc": "The classic rotary speaker effect at slow speed. The speed is set to the actual fixed slow speed of a Leslie, but you can beat-sync the speed by adjusting the Speed control to “1 measure”."
+ },
+ {
+  "n": 95,
+  "name": "Rotary Fast",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Speed",
+  "cat": "Rotary, Vibrato & Univibe",
+  "desc": "The classic rotary speaker effect at fast speed. The speed is set to the actual fixed fast speed of a Leslie, but you can beat-sync the speed by adjusting the Speed control to “1/16 notes”."
+ },
+ {
+  "n": 96,
+  "name": "Rotary Slow, Overdrive",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Speed",
+  "cat": "Rotary, Vibrato & Univibe",
+  "desc": "Same as #94 but with an overdriven AC30"
+ },
+ {
+  "n": 97,
+  "name": "Rotary Fast, Overdrive",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Speed",
+  "cat": "Rotary, Vibrato & Univibe",
+  "desc": "Same as #95 but with an overdriven AC30"
+ },
+ {
+  "n": 98,
+  "name": "Vibrato",
+  "effect": "Effect On/Off",
+  "pdl1": "Delay Vol",
+  "pdl2": "Reverb Vol",
+  "cat": "Rotary, Vibrato & Univibe",
+  "desc": "This combines an AC30, vibrato, reverb and delay, similar to Bill Frisell’s sound."
+ },
+ {
+  "n": 99,
+  "name": "Univibe",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "Mod Speed",
+  "cat": "Rotary, Vibrato & Univibe",
+  "desc": "The classic pedal used by Hendrix on Band of Gypsies, combined here with Hendrix’s Marshall tone. We emulated the Univibe here with a sweeping notch filter."
+ },
+ {
+  "n": 100,
+  "name": "1/8 Note Random Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Mod Depth",
+  "pdl2": "Mod Speed",
+  "cat": "Random Filter",
+  "desc": "This effect is like a wah pedal that instantly moves to a different random position every 1/8 note in sync to the beat. A short delay adds depth."
+ },
+ {
+  "n": 101,
+  "name": "1/8 Note Triplet Random Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Random Filter",
+  "desc": "Same as #100 but changing every 1/8 note triplet and with ¼ note triplet delay."
+ },
+ {
+  "n": 102,
+  "name": "1/16 Note Random Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "Delay Vol",
+  "cat": "Random Filter",
+  "desc": "Same as #100 but changing every 1/16 note and with 1/8 note triplet delay."
+ },
+ {
+  "n": 103,
+  "name": "1/4 Note Random Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Dotted 8 Dly",
+  "pdl2": "Delay Stereo",
+  "cat": "Random Filter",
+  "desc": "Same as #100 but changing every 1/4 note. The filtered tone is on the left and an 1/8 note delay is on the right."
+ },
+ {
+  "n": 104,
+  "name": "Moving Bass Tension",
+  "effect": "Effect On/Off",
+  "pdl1": "Filter Freq",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Random Filter",
+  "desc": "Under the unprocessed guitar signal is a 1/16 note random filter & dotted 1/8 note delay. It adds a great moving tension subtext to the guitar part."
+ },
+ {
+  "n": 105,
+  "name": "Random Filter Spikes",
+  "effect": "Effect On/Off",
+  "pdl1": "Soft spikes",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Random Filter",
+  "desc": "Random rhythmic 1/8 note spikes of filtered tone. With dotted 1/8 note delay, this turns any sustained part into an incredible ear-turning phrase."
+ },
+ {
+  "n": 106,
+  "name": "Random Filter Swells",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Random Filter",
+  "desc": "Same as #105 except that the filter sweeps up. Like playing guitar through hundreds of little popping bubbles."
+ },
+ {
+  "n": 107,
+  "name": "Random Filter Pinpoints",
+  "effect": "Effect On/Off",
+  "pdl1": "Soft spikes",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Random Filter",
+  "desc": "Like #105 but the spikes are much sharper. Ouch."
+ },
+ {
+  "n": 108,
+  "name": "1/8 Note Random Filter Tremolo",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Random Filter",
+  "desc": "Similar to our Filter Tremolo but the height of each pulse is random."
+ },
+ {
+  "n": 109,
+  "name": "Swing Time Filter Sweeps",
+  "effect": "Effect On/Off",
+  "pdl1": "Straight 16s",
+  "pdl2": "Triplets",
+  "cat": "Random Filter",
+  "desc": "Filter spikes in 1/16 note swing time."
+ },
+ {
+  "n": 110,
+  "name": "High Gain Solo with 1/8 Random Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Rnd Speed",
+  "pdl2": "Resonance",
+  "cat": "Random Filter",
+  "desc": "An 1/8 note random filter on a high gain amp tone. A great way to make a solo unique."
+ },
+ {
+  "n": 111,
+  "name": "High Gain Solo with 1/16 Random Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Rnd Speed",
+  "pdl2": "Resonance",
+  "cat": "Random Filter",
+  "desc": "Same as #110 except with random 1/16 note filter"
+ },
+ {
+  "n": 112,
+  "name": "1/8 Note Random Flanger",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "1/16 Delay",
+  "cat": "Random Flanger",
+  "desc": "This is like a flanger that instead of slowly sweeping up and down, instantly switches to a new random position every 1/8 note. Great effect."
+ },
+ {
+  "n": 113,
+  "name": "1/8 Note Random Flanger with Delay",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Delay Vol",
+  "cat": "Random Flanger",
+  "desc": "Same as #112 except with a dotted 1/8 note delay"
+ },
+ {
+  "n": 114,
+  "name": "1/8 Note Triplet Random Flanger",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Delay Vol",
+  "cat": "Random Flanger",
+  "desc": "Same as #112 except the flanger frequency changes every 1/8 note triplet"
+ },
+ {
+  "n": 115,
+  "name": "1/16 Note Random Flanger",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "Delay Vol",
+  "cat": "Random Flanger",
+  "desc": "Same as #112 except the flanger frequency changes every 1/16 triplet"
+ },
+ {
+  "n": 116,
+  "name": "1/16 Note Random Flanger 2",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "Mod Stereo",
+  "cat": "Random Flanger",
+  "desc": "Same as #115 except with dotted 1/8 note delay"
+ },
+ {
+  "n": 117,
+  "name": "AC30 & 1/8 Random Flanger",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "Mod Speed",
+  "cat": "Random Flanger",
+  "desc": "An overdriven AC30 with our 1/8 note random flanger"
+ },
+ {
+  "n": 118,
+  "name": "Marshall & 1/8 Random Flanger",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "Mod Speed",
+  "cat": "Random Flanger",
+  "desc": "A Marshall with our 1/8 note random flanger"
+ },
+ {
+  "n": 119,
+  "name": "High-Gain Random 1/8 Flanger Solo",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "Delay Vol",
+  "cat": "Random Flanger",
+  "desc": "A high gain solo tone processed through the 1/8 note random flanger"
+ },
+ {
+  "n": 120,
+  "name": "High-Gain Random 1/16 Flanger Solo",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "Delay Vol",
+  "cat": "Random Flanger",
+  "desc": "A high gain solo tone processed through the 1/16 note random flanger"
+ },
+ {
+  "n": 121,
+  "name": "Random Spike Tremolo",
+  "effect": "Effect On/Off",
+  "pdl1": "Effect Depth",
+  "pdl2": "Delay Stereo",
+  "cat": "Random Tremolo",
+  "desc": "Random 1/16 note spikes in volume"
+ },
+ {
+  "n": 122,
+  "name": "Random Tremolo, 1/16 Notes",
+  "effect": "Effect On/Off",
+  "pdl1": "Effect Depth",
+  "pdl2": "Delay Vol",
+  "cat": "Random Tremolo",
+  "desc": "Like 1/16 note tremolo except each pulse is random volume level"
+ },
+ {
+  "n": 123,
+  "name": "Random 1/16 spikes",
+  "effect": "Effect On/Off",
+  "pdl1": "Effect Depth",
+  "pdl2": "Delay Stereo",
+  "cat": "Random Tremolo",
+  "desc": "Random 1/16 note spikes in volume, overdrive"
+ },
+ {
+  "n": 124,
+  "name": "Random 1/8 Note Spikes",
+  "effect": "Effect On/Off",
+  "pdl1": "Soft Spikes",
+  "pdl2": "Delay Vol",
+  "cat": "Random Tremolo",
+  "desc": "Random 1/8 note spikes in volume, overdrive"
+ },
+ {
+  "n": 125,
+  "name": "Accent on 2 & 4",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Delay Vol",
+  "cat": "Filter Sequences",
+  "desc": "The sequence puts the accent on 2 & 4"
+ },
+ {
+  "n": 126,
+  "name": "Accent on 2 & 4, take 2",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Delay Vol",
+  "cat": "Filter Sequences",
+  "desc": "Same as #125 but with a high-gain sound."
+ },
+ {
+  "n": 127,
+  "name": "Up & Down2",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Resonance",
+  "cat": "Filter Sequences",
+  "desc": "This one uses filter sequence variation 4 with a dotted 1/8 note delay."
+ },
+ {
+  "n": 128,
+  "name": "Boom Chik, Boom-Boom Chik",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Filter Freq",
+  "cat": "Filter Sequences",
+  "desc": "This one uses filter sequence variation 3 with dotted 1/8 note delay."
+ },
+ {
+  "n": 129,
+  "name": "Complex 1/16 Note Pattern",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Filter Freq",
+  "cat": "Filter Sequences",
+  "desc": "This one uses filter sequence variation 5, which has a lot of movement and then a pause before looping back."
+ },
+ {
+  "n": 130,
+  "name": "Fast-Moving Bass Tension2",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Filter Freq",
+  "cat": "Filter Sequences",
+  "desc": "This one, using filter sequence variation 6, provides a fast-moving 1/16 note bass tension under your musical phrase."
+ },
+ {
+  "n": 131,
+  "name": "3-against-4 Slow Groove",
+  "effect": "Effect On/Off",
+  "pdl1": "Soft Spikes",
+  "pdl2": "Mod Stereo",
+  "cat": "Filter Sequences",
+  "desc": "This one uses filter sequence variation 8."
+ },
+ {
+  "n": 132,
+  "name": "1/16 Power Groove",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Resonance",
+  "cat": "Filter Sequences",
+  "desc": "Using filter sequence variation 9, this very active filter movement sounds great even with simple sustained chords."
+ },
+ {
+  "n": 133,
+  "name": "2+3+3 Fast Power Groove",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Resonance",
+  "cat": "Filter Sequences",
+  "desc": "This rock rhythmic pattern using filter sequence variation 14 cranks up the filter resonance and likes to run at around 135 BPM."
+ },
+ {
+  "n": 134,
+  "name": "Half Time Power Groove",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Resonance",
+  "cat": "Filter Sequences",
+  "desc": "This half-time rock rhythm pattern, using filter sequence variation 15, feels pretty good around 125 BPM."
+ },
+ {
+  "n": 135,
+  "name": "1/8 Note Power Groove",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Filter Freq",
+  "cat": "Filter Sequences",
+  "desc": "This rock rhythm pattern uses filter sequence variation 17 and seems to work well at around 100 BPM."
+ },
+ {
+  "n": 136,
+  "name": "1/8ths & Upsweeps",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Resonance",
+  "cat": "Filter Sequences",
+  "desc": "This rock rhythm pattern uses filter sequence variation 18 and seems to work well at around 100 BPM."
+ },
+ {
+  "n": 137,
+  "name": "Soft 1/16 Groove",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Soft spikes",
+  "cat": "Filter Sequences",
+  "desc": "This pattern, filter sequence 20, is nearly random but very seductive in its quiet subtlety."
+ },
+ {
+  "n": 138,
+  "name": "Soft 1/16 Groove 2",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Filter Freq",
+  "cat": "Filter Sequences",
+  "desc": "Similar to #137, this one’s fun to play softly for hours. It uses filter sequence variation 16."
+ },
+ {
+  "n": 139,
+  "name": "Soft 1/16 Groove 3",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Filter Freq",
+  "cat": "Filter Sequences",
+  "desc": "Another great soft groove for sailing off into the imagination. This one uses filter sequence 16."
+ },
+ {
+  "n": 140,
+  "name": "Boulevard of Broken Dreams",
+  "effect": "Effect On/Off",
+  "pdl1": "FX Depth",
+  "pdl2": "Sharper",
+  "cat": "Tremolo Sequences",
+  "desc": "Using our Tremolo Sequence 11, this recreates the guitar sound used on Green Day’s 2004 hit “Boulevard of Broken Dreams”. To get the same riff, sustain the following 4 chords for 1 bar each and repeat: Em, G, D, A."
+ },
+ {
+  "n": 141,
+  "name": "Syncopated 1/16 Spikes",
+  "effect": "Effect On/Off",
+  "pdl1": "FX Depth",
+  "pdl2": "Delay Vol",
+  "cat": "Tremolo Sequences",
+  "desc": "Using tremolo sequence 15, this one responds well to lightly played arpeggios at around 100 BPM."
+ },
+ {
+  "n": 142,
+  "name": "Reggae",
+  "effect": "Effect On/Off",
+  "pdl1": "FX Depth",
+  "pdl2": "De-Swing",
+  "cat": "Tremolo Sequences",
+  "desc": "Our Tremolo Sequence #1 gives this reggae rhythm. Start out with sustained minor chords and let the sequence add the Reggae rhythm."
+ },
+ {
+  "n": 143,
+  "name": "Accent on 2 & 4",
+  "effect": "Effect On/Off",
+  "pdl1": "FX Depth",
+  "pdl2": "Delay Vol",
+  "cat": "Tremolo Sequences",
+  "desc": "This sequence, our Tremolo Sequence #3, is basically a sequence of 1/8 note pulses of soft-Medium-LOUD-Medium volumes, with the LOUD pulses on the 2 and 4 counts of the bar. 1/16 note delay turns it into a 1/16 note rhythm. It works well at around 100 BPM."
+ },
+ {
+  "n": 144,
+  "name": "Up & Down",
+  "effect": "Effect On/Off",
+  "pdl1": "FX Depth",
+  "pdl2": "Sharper",
+  "cat": "Tremolo Sequences",
+  "desc": "This sequence, our Tremolo Sequence #4, provides a series of soft-attack 1/8 note pulses rising in volume toward the 3 count of each bar then fading down after it. If you’re using its assigned drumbeat #59, notice the half-swing feel of the tremolo pulses. To adjust the amount of swing, change the drumbeat’s Timebase setting or simply change drumbeats; all AdrenaLinn sequence (filter, tremolo or arpeggiator sequences) use the same swing timing as the currently-selected drumbeat."
+ },
+ {
+  "n": 145,
+  "name": "1/16 Triplets",
+  "effect": "Effect On/Off",
+  "pdl1": "FX Depth",
+  "pdl2": "Delay Vol",
+  "cat": "Tremolo Sequences",
+  "desc": "This sequence, our Tremolo sequence #17, provides only a simple pattern of 1/8 note pulses. The 1/16 note triplet rhythm comes from the addition of 1/8 note triplet delay with repeats, which overlap to form 1/16 note triplets. Great with a swing beat of around 90 BPM."
+ },
+ {
+  "n": 146,
+  "name": "3+2+2 Rhythm",
+  "effect": "Effect On/Off",
+  "pdl1": "FX Depth",
+  "pdl2": "Delay Vol",
+  "cat": "Tremolo Sequences",
+  "desc": "This sequence, our Tremolo sequence #7, provides a 3+2+2 rhythm that works well at around 100 BPM. The distortion from our RLD Bite amp model leans it toward interesting rock feels."
+ },
+ {
+  "n": 147,
+  "name": "Upsweeps",
+  "effect": "Effect On/Off",
+  "pdl1": "FX Depth",
+  "pdl2": "Delay Stereo",
+  "cat": "Tremolo Sequences",
+  "desc": "This sequence, our Tremolo Sequence #19, has some hard-switched volume changes and some slow-rise changes. The ¼ note delay on the right side plays with the rhythm in interesting ways."
+ },
+ {
+  "n": 148,
+  "name": "Syncopated 1/8ths",
+  "effect": "Effect On/Off",
+  "pdl1": "FX Depth",
+  "pdl2": "Delay Vol",
+  "cat": "Tremolo Sequences",
+  "desc": "This sequence, Tremolo Sequence #18, provides a subtle syncopated rhythm that is effective with a variety of soft musical parts because it doesn’t get in the way too much."
+ },
+ {
+  "n": 149,
+  "name": "Half Pushed 1/8ths",
+  "effect": "Effect On/Off",
+  "pdl1": "FX Depth",
+  "pdl2": "Delay Vol",
+  "cat": "Tremolo Sequences",
+  "desc": "This one uses Tremolo sequence #12 and similar to preset 148, provides a subtle syncopated rhythm that can be used over a wide variety of musical parts."
+ },
+ {
+  "n": 150,
+  "name": "Bigger Than My Body",
+  "effect": "Effect On/Off",
+  "pdl1": "Effect Depth",
+  "pdl2": "Transpose +7",
+  "cat": "Arpeggiator Sequences",
+  "desc": "Here’s the sound from the original AdrenaLinn model that John Mayer used on his 2004 hit “Bigger Than My Body”. Thanks, John. To play the opening riff, play an Esus chord on bar 1, then Esus followed by E on the first two 1/8 notes of bar 2. Repeat. This uses Arpeggiator Sequence 5."
+ },
+ {
+  "n": 151,
+  "name": "E Harmonic Minor",
+  "effect": "Effect On/Off",
+  "pdl1": "Effect Depth",
+  "pdl2": "Transpose +7",
+  "cat": "Arpeggiator Sequences",
+  "desc": "Try strumming an E minor chord—or simply muted strings—in time to the rhythm. This uses Arpeggiator Sequence 4."
+ },
+ {
+  "n": 152,
+  "name": "Chromatic Up & Down",
+  "effect": "Effect On/Off",
+  "pdl1": "Effect Depth",
+  "pdl2": "Transpose +5",
+  "cat": "Arpeggiator Sequences",
+  "desc": "This uses Arpeggiator Sequence 5."
+ },
+ {
+  "n": 153,
+  "name": "Ascending Fifths",
+  "effect": "Effect On/Off",
+  "pdl1": "Effect Depth",
+  "pdl2": "Transpose +5",
+  "cat": "Arpeggiator Sequences",
+  "desc": "This sequence, Arpeggiator Sequence #6, ascends through 1/8 notes E, B, F#, C# (fifths); then ascends through 1/8 notes E, D, A, E and repeats. Maybe play E followed by D/E, ½ bar each?"
+ },
+ {
+  "n": 154,
+  "name": "Em Pentatonic Up & Down",
+  "effect": "Effect On/Off",
+  "pdl1": "Effect Depth",
+  "pdl2": "Transpose -2",
+  "cat": "Arpeggiator Sequences",
+  "desc": "This sequence, #8, simply resonates an ascending then descending Em pentatonic scale. Try strumming an open E with undefined 3rd (only root & 5) on ¼ notes to start."
+ },
+ {
+  "n": 155,
+  "name": "E Bass Line",
+  "effect": "Effect On/Off",
+  "pdl1": "Effect Depth",
+  "pdl2": "Transpose +5",
+  "cat": "Arpeggiator Sequences",
+  "desc": "This sequence, #16, simply resonates a bass line of E, E, G, A, B, B, A, G. Try playing muted 1/8 note low E chords using only root and 5th, as these low notes better permit you to hear the resonant effect."
+ },
+ {
+  "n": 156,
+  "name": "E Bass Line #2",
+  "effect": "Effect On/Off",
+  "pdl1": "Effect Depth",
+  "pdl2": "Transpose +5",
+  "cat": "Arpeggiator Sequences",
+  "desc": "This sequence, #11, is similar to #155 but uses a different Em pentatonic bass line. As with #155, start off playing muted 1/8 note low E chords using only root and 5th."
+ },
+ {
+  "n": 157,
+  "name": "E Bass Line #3",
+  "effect": "Effect On/Off",
+  "pdl1": "Effect Depth",
+  "pdl2": "Transpose +5",
+  "cat": "Arpeggiator Sequences",
+  "desc": "This sequence, #14, is similar to preset 155 but uses a very simple looped bass line of E, E, B, D. As with #155, start off playing muted 1/8 note low E chords using only root and 5th."
+ },
+ {
+  "n": 158,
+  "name": "E Lydian mode",
+  "effect": "Effect On/Off",
+  "pdl1": "Effect Depth",
+  "pdl2": "Transpose +5",
+  "cat": "Arpeggiator Sequences",
+  "desc": "This sequence, #17, resonates notes along an E Lydian mode scale. As with the others above, start out playing muted 1/8 note low E chords using only root and 5th."
+ },
+ {
+  "n": 159,
+  "name": "Ascending Fourths in E",
+  "effect": "Effect On/Off",
+  "pdl1": "Effect Depth",
+  "pdl2": "Transpose +7",
+  "cat": "Arpeggiator Sequences",
+  "desc": "This sequence, #20, resonates 5 sets of 3 ascending 4th intervals, starting on E, F#, A, B and C#, then throws in a high D# at the end. As with the others above, start out playing muted 1/8 note low E chords using only root and 5th."
+ },
+ {
+  "n": 160,
+  "name": "Auto Wah",
+  "effect": "Effect On/Off",
+  "pdl1": "Overdrive",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Auto Wah",
+  "desc": "The classic envelope filter sound—the harder you play, the higher the filter frequency."
+ },
+ {
+  "n": 161,
+  "name": "Inverted Auto Wah",
+  "effect": "Effect On/Off",
+  "pdl1": "Delay Vol",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Auto Wah",
+  "desc": "The harder you play, the lower the filter frequency."
+ },
+ {
+  "n": 162,
+  "name": "Slow Opening Auto Wah",
+  "effect": "Effect On/Off",
+  "pdl1": "Attack Time",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Auto Wah",
+  "desc": "Like #160 except the rise and fall times for the filter are always the same. Use the Speed parameter to shorten or lengthen them to taste."
+ },
+ {
+  "n": 163,
+  "name": "Peak Hold Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Delay Vol",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Auto Wah",
+  "desc": "Like #160, the filter frequency is proportional to how hard you pick each note. But in this case the filter holds that frequency until you pick the next note. A very cool and exclusive AdrenaLinn effect."
+ },
+ {
+  "n": 164,
+  "name": "Guitar Synth",
+  "effect": "Effect On/Off",
+  "pdl1": "Attack Time",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Auto Wah",
+  "desc": "Though it sounds like a guitar synth sound, it’s actually a high-gain Soldano lead tone with a slow-opening auto-wah before it. Use the Speed parameter to adjust the rise and fall times for the filter."
+ },
+ {
+  "n": 165,
+  "name": "Slow Open High Gain Auto Wah",
+  "effect": "Effect On/Off",
+  "pdl1": "Attack Time",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Auto Wah",
+  "desc": "Like #163 but with a Soldano high-gain solo tone"
+ },
+ {
+  "n": 166,
+  "name": "High Gain Peak Hold Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Resonance",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Auto Wah",
+  "desc": "Like #164 but with a Soldano high-gain solo tone"
+ },
+ {
+  "n": 167,
+  "name": "Classic Wah Pedal",
+  "effect": "Effect On/Off",
+  "pdl1": "Wah Pedal",
+  "pdl2": "Overdrive",
+  "cat": "Auto Wah",
+  "desc": "Connect a MIDI expression pedal 1 for the classic wah pedal sound. See the note at the end of the Preset list on how to do this."
+ },
+ {
+  "n": 168,
+  "name": "Talk Box with overdrive",
+  "effect": "Effect On/Off",
+  "pdl1": "Deep voice",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Talk Box",
+  "desc": "The classic Talk Box sound, with overdrive to add harmonics. The modeled mouth “opens” wider with louder notes."
+ },
+ {
+  "n": 169,
+  "name": "Talk Box Clean",
+  "effect": "Effect On/Off",
+  "pdl1": "Deep voice",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Talk Box",
+  "desc": "Same as #168 but without the overdrive"
+ },
+ {
+  "n": 170,
+  "name": "Talk Box Inverted",
+  "effect": "Effect On/Off",
+  "pdl1": "Deep voice",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Talk Box",
+  "desc": "Same as #168 but the louder you play, the more “closed” the modeled mouth is."
+ },
+ {
+  "n": 171,
+  "name": "Talk Box Slow Attack",
+  "effect": "Effect On/Off",
+  "pdl1": "Fast attack",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Talk Box",
+  "desc": "Same as #168 but with fixed opening and closing times. You can adjust these times with the Speed parameter."
+ },
+ {
+  "n": 172,
+  "name": "Talk Box Peak Hold",
+  "effect": "Effect On/Off",
+  "pdl1": "Deep voice",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Talk Box",
+  "desc": "Like #168, the filter frequency is proportional to how hard you pick each note. But in this case the talk box holds its frequency until you pick the next note. A very cool and exclusive AdrenaLinn effect."
+ },
+ {
+  "n": 173,
+  "name": "Note-Triggered Chorus",
+  "effect": "Effect On/Off",
+  "pdl1": "Overdrive",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Talk Box",
+  "desc": "Instead of a normal chorus effect’s regular up and down movement, this chorus moves up and down following the envelope of each note played."
+ },
+ {
+  "n": 174,
+  "name": "High Gain Talk Box",
+  "effect": "Effect On/Off",
+  "pdl1": "Deep voice",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Talk Box",
+  "desc": "Here’s the same talk box but placed after a Bogner Uberschall high-gain solo tone"
+ },
+ {
+  "n": 175,
+  "name": "Talk Pedal",
+  "effect": "Effect On/Off",
+  "pdl1": "Talk",
+  "pdl2": "FX-Dry Mix",
+  "cat": "Talk Box",
+  "desc": "Connect a MIDI expression pedal to change the Talk Box frequency with your foot like a wah pedal. See the note at the end of the Preset list on how to do this."
+ },
+ {
+  "n": 176,
+  "name": "Volume Swell",
+  "effect": "Effect On/Off",
+  "pdl1": "Delay Vol",
+  "pdl2": "Reverb Vol",
+  "cat": "Volume Swell",
+  "desc": "The volume swells with each new note played"
+ },
+ {
+  "n": 177,
+  "name": "Volume Swell with distortion",
+  "effect": "Effect On/Off",
+  "pdl1": "Delay Vol",
+  "pdl2": "Reverb Vol",
+  "cat": "Volume Swell",
+  "desc": "Same as #176 but with amp distortion"
+ },
+ {
+  "n": 178,
+  "name": "2 Bar Delay Loop",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Stereo width",
+  "cat": "Delay Loops",
+  "desc": "The normal guitar signal is on the left and a 1-bar delay is on the right. Play chords for one bar then solo over them on the second bar and repeat. At tempos of 172 BPM or lower, the loop length changes to 1 bar. This is because the lower tempo would require more delay time than the maximum 2.8 seconds."
+ },
+ {
+  "n": 179,
+  "name": "1 Bar Delay Loop, Distortion",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Stereo width",
+  "cat": "Delay Loops",
+  "desc": "Same as #178 but with distortion."
+ },
+ {
+  "n": 180,
+  "name": "Spaceships Taking Off",
+  "effect": "Effect On/Off",
+  "pdl1": "Thrusters",
+  "pdl2": "Afterburner",
+  "cat": "Weird & Sci-Fi",
+  "desc": "At least it sounded to us like spaceships taking off."
+ },
+ {
+  "n": 181,
+  "name": "Rubber Band Strings",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Delay Vol",
+  "cat": "Weird & Sci-Fi",
+  "desc": "The pitch bends down then up on each note, and the harder you play, the more the pitch bends."
+ },
+ {
+  "n": 182,
+  "name": "Sample & Hold Oscillator",
+  "effect": "Effect On/Off",
+  "pdl1": "Speed",
+  "pdl2": "Dly Repeats",
+  "cat": "Weird & Sci-Fi",
+  "desc": "Sometimes called “sample & hold”, this random pitch oscillator sounds only when you play."
+ },
+ {
+  "n": 183,
+  "name": "Note-Activated Whistling",
+  "effect": "Effect On/Off",
+  "pdl1": "FX-Dry Mix",
+  "pdl2": "Delay Time",
+  "cat": "Weird & Sci-Fi",
+  "desc": "A sine oscillator sweeps up & down in response to play notes."
+ },
+ {
+  "n": 184,
+  "name": "Mangled Notes",
+  "effect": "Effect On/Off",
+  "pdl1": "Annihilate",
+  "pdl2": "Obliterate",
+  "cat": "Weird & Sci-Fi",
+  "desc": "Your notes are chopped up and repositioned in real time. Try playing fast solo lines, if you dare."
+ },
+ {
+  "n": 185,
+  "name": "Slow Groove with Sweeping Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Mod Depth",
+  "cat": "Processed Drumbeats",
+  "desc": ""
+ },
+ {
+  "n": 186,
+  "name": "Rock Beat With Arpeggiator Bass Line",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Mod Depth",
+  "cat": "Processed Drumbeats",
+  "desc": ""
+ },
+ {
+  "n": 187,
+  "name": "Techno Beat With Flanger",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Mod Depth",
+  "cat": "Processed Drumbeats",
+  "desc": ""
+ },
+ {
+  "n": 188,
+  "name": "Slow Groove & Random Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Mod Depth",
+  "cat": "Processed Drumbeats",
+  "desc": ""
+ },
+ {
+  "n": 189,
+  "name": "Rock Beat & Random Distorted Filter",
+  "effect": "Effect On/Off",
+  "pdl1": "Volume",
+  "pdl2": "Mod Depth",
+  "cat": "Processed Drumbeats",
+  "desc": ""
+ }
+]
