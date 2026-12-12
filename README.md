@@ -36,7 +36,13 @@ The interface is available in English and French (it follows the language of the
 
 1. Download `AdrenaLinn-Editor-1.0-macOS.zip` from the [latest release](https://github.com/Kitusai/adrenalinn-editor/releases/latest) and double-click it to unzip.
 2. Move **AdrenaLinn Editor.app** to your Applications folder.
-3. The application is not notarized by Apple, so macOS blocks it the first time. Open **System Settings → Privacy & Security**, scroll down to the message about AdrenaLinn Editor, click **Open Anyway** and confirm. After that, it opens normally.
+3. The application is not notarized by Apple, so macOS blocks it the first time:
+   1. A message says that AdrenaLinn Editor was not opened: click **Done** (not *Move to Trash*).
+   2. Open **System Settings → Privacy & Security**, scroll down to Security and click **Open Anyway** next to the message about AdrenaLinn Editor.
+   3. Click **Open Anyway** again in the dialog that appears.
+   4. Confirm with Touch ID or your administrator password.
+
+   After that, it opens normally.
 
 To copy the application to another Mac, zip it first: copying the bare application through some cloud drives removes its permission to run.
 
