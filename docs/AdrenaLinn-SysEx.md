@@ -1,4 +1,4 @@
-# AdrenaLinn III — SysEx implementation as used by AdrenaLinn Editor
+# AdrenaLinn III — SysEx implementation as used by AdrenaLinn III Editor
 
 This note records how the editor talks to the pedal. It follows the *AdrenaLinn III MIDI Implementation* document by Roger Linn Design (8/1/07). Points marked **verified** were checked on a pedal running firmware 3.0.3.
 

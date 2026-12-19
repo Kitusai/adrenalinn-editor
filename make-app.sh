@@ -1,5 +1,5 @@
 #!/bin/bash
-# Fabrique « AdrenaLinn Editor.app », universelle (Intel + Apple Silicon) sans Xcode complet :
+# Fabrique « AdrenaLinn III Editor.app », universelle (Intel + Apple Silicon) sans Xcode complet :
 # deux compilations (--triple arm64 puis x86_64) réunies par lipo. Repris de l'éditeur HPD-15.
 # La compilation se fait hors Google Drive (~/Library/Caches/AdrenaLinnBuild).
 # Si une architecture échoue, l'application est faite pour l'architecture de ce Mac seulement.
@@ -7,10 +7,10 @@
 set -o pipefail
 cd "$(dirname "$0")"
 
-APP="AdrenaLinn Editor.app"
+APP="AdrenaLinn III Editor.app"
 PRODUCT="AdrenaLinn"
 ICON_SRC="Icon/AppIcon.png"
-VERSION="1.0"
+VERSION="1.1"
 SCRATCH="$HOME/Library/Caches/AdrenaLinnBuild"
 LOG="build-log.txt"
 : > "$LOG"
@@ -84,14 +84,14 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <key>CFBundleName</key><string>AdrenaLinn Editor</string>
-    <key>CFBundleDisplayName</key><string>AdrenaLinn Editor</string>
+    <key>CFBundleName</key><string>AdrenaLinn III Editor</string>
+    <key>CFBundleDisplayName</key><string>AdrenaLinn III Editor</string>
     <key>CFBundleExecutable</key><string>$PRODUCT</string>
     <key>CFBundleIdentifier</key><string>io.github.kitusai.adrenalinn-editor</string>
     $ICON_KEY
     <key>CFBundlePackageType</key><string>APPL</string>
     <key>CFBundleShortVersionString</key><string>$VERSION</string>
-    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleVersion</key><string>2</string>
     <key>LSMinimumSystemVersion</key><string>12.0</string>
     <key>LSApplicationCategoryType</key><string>public.app-category.music</string>
     <key>NSHighResolutionCapable</key><true/>

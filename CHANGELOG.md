@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1 — 2026-12-19
+
+- The application is now called **AdrenaLinn III Editor**, so that nobody thinks it is meant for the original AdrenaLinn.
+- Settings, Library and Backups folders from version 1.0 are kept.
+- If you installed version 1.0, delete **AdrenaLinn Editor.app** from your Applications folder after installing this version.
+
 ## 1.0 — 2026-12-12
 
 First public release.

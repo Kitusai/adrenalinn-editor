@@ -14,7 +14,7 @@ let package = Package(
         // (preset, drumbeat, système), client, catalogue des noms d'usine. Aucune dépendance à CoreMIDI.
         .target(name: "AdrenaLinnCore",
                 resources: [.copy("Resources/presets.json"), .copy("Resources/drums.json")]),
-        // Application « Editeur AdrenaLinn » (SwiftUI + CoreMIDI).
+        // Application « AdrenaLinn III Editor » (SwiftUI + CoreMIDI).
         .executableTarget(name: "AdrenaLinn", dependencies: ["AdrenaLinnCore"]),
         // Outil de diagnostic en console (CoreMIDI), en lecture seule.
         .executableTarget(name: "AdrenaLinnDiag", dependencies: ["AdrenaLinnCore"]),

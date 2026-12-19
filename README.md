@@ -1,4 +1,4 @@
-# AdrenaLinn Editor
+# AdrenaLinn III Editor
 
 A native macOS editor and librarian for the Roger Linn Design **AdrenaLinn III** guitar effects pedal and drum machine. It shows every setting of the pedal on one screen, sends each change to the pedal as you make it, and follows the pedal when you turn its knobs.
 
@@ -34,11 +34,11 @@ The interface is available in English and French (it follows the language of the
 
 ## Installation
 
-1. Download `AdrenaLinn-Editor-1.0-macOS.zip` from the [latest release](https://github.com/Kitusai/adrenalinn-editor/releases/latest) and double-click it to unzip.
-2. Move **AdrenaLinn Editor.app** to your Applications folder.
+1. Download the `AdrenaLinn-III-Editor-…-macOS.zip` file from the [latest release](https://github.com/Kitusai/adrenalinn-editor/releases/latest) and double-click it to unzip.
+2. Move **AdrenaLinn III Editor.app** to your Applications folder.
 3. The application is not notarized by Apple, so macOS blocks it the first time:
-   1. A message says that AdrenaLinn Editor was not opened: click **Done** (not *Move to Trash*).
-   2. Open **System Settings → Privacy & Security**, scroll down to Security and click **Open Anyway** next to the message about AdrenaLinn Editor.
+   1. A message says that AdrenaLinn III Editor was not opened: click **Done** (not *Move to Trash*).
+   2. Open **System Settings → Privacy & Security**, scroll down to Security and click **Open Anyway** next to the message about AdrenaLinn III Editor.
    3. Click **Open Anyway** again in the dialog that appears.
    4. Confirm with Touch ID or your administrator password.
 
@@ -59,7 +59,7 @@ git clone https://github.com/Kitusai/adrenalinn-editor.git
 cd adrenalinn-editor
 swift run AdrenaLinnChecks    # checks without the pedal: everything should be OK
 swift run AdrenaLinn          # runs the editor
-./make-app.sh                 # builds "AdrenaLinn Editor.app" (universal, ad hoc signed)
+./make-app.sh                 # builds "AdrenaLinn III Editor.app" (universal, ad hoc signed)
 ```
 
 ## Diagnostics tool
